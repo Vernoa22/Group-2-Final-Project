@@ -21,11 +21,6 @@ body{
 
 }
 
-.tips{
-    position: absolute;
-    top: 10px;
-    right: 10px;
-}
 
 .orange{
 
@@ -36,7 +31,19 @@ p{
     color: black;
 }
 
+/* this will serve as a guide for the player */
+.clue{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
 
+.clueList{
+
+
+}
+
+/* when dialog is active the background should blur and get darker*/
 dialog{
     position: fixed;
     top: 50%;
