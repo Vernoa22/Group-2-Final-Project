@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Who is the Imposter?</title>
+    <link rel="stylesheet" href="finalproject.css">
+    <script src="finalproject.js" defer></script>
+</head>
+<body>
+    <!-- This game happens on one map -->
+     <div id="map">
+
+        <p id="objective">Objective: Find the killer. Talk to the crew to find clues.</p>
+
+        <!-- Different Rooms -->
+
+        <div class="room" id="cafeteria"></div>
+        <div class="room" id="medbay"></div>
+        <div class="room" id="admin"></div>
+        <div class="room" id="eletrical"></div>
+        <div class="room" id="security"></div>
+        <div class="room" id="storage"></div>
+        
+        <!-- Characters -->
+        <img class="npc crewmate player" id="green" src="/Group-2-Final-Project/images/green.png">
+        <img class="npc crewmate" id="orange" src="/Group-2-Final-Project/images/orange.png">
+        <img class="npc crewmate imposter" id="red" src="/Group-2-Final-Project/images/red.png">
+        <img class="npc crewmate" id="pink" src="/Group-2-Final-Project/images/pink.png">
+        <img class="npc crewmate" id="yellow" src="/Group-2-Final-Project/images/yellow.png">
+        <img class="npc crewmate" id="cyan" src="/Group-2-Final-Project/images/cyan.png">
+
+        <!-- Clue Box -->
+        <div id="clue">
+            <h3>Clues</h3>
+            <ul id="clueList">
+            </ul>
+            <!-- Accuse Button here in clue so that the player won't have to look for multiple boxes on the screen -->
+            <button id="accuseButton">Accuse</button>
+        </div>
+
+        <!-- Small label that shows that a character is doing when you hover over them. -->
+
+        <p id="actionLabel" class="hidden"></p>
+
+
+        <!-- Title Screen -->
+        <div id="titleScreen">
+            <h1>Who Is The Imposter?</h1>
+            <p id="context">
+                A crewmember has been murdered. You are Green.
+                Talk to your crewmembers to discover clues to find who is the imposter.
+            </p>
+            <button id="startButton">Start</button>
+        </div>
+
+     </div>
+</body>
+</html>
