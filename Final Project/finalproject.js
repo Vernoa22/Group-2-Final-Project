@@ -7,8 +7,8 @@ let clueBox = document.getElementById("clue");
 let clueList = document.getElementById("clueList");
 let accuseButton = document.getElementById("accuseButton")
 
-let objective = document.get.ElementById("objective");
-let actionLabel = document.get.ElementById("actionLabel");
+let objective = document.getElementById("objective");
+let actionLabel = document.getElementById("actionLabel");
 
 let characters = document.querySelectorAll(".npc");
 
