@@ -1,0 +1,79 @@
+WIP dialogue
+Dialogue
+Character positions: red=security, pink=café, orange= storage, blue= admin, yellow=electrical
+Green will change rooms depending on what the player clicks
+Pop-up: Detective green, there is an intruder onboard the ship who is suspected to have something to do with purple’s sudden disappearance and it is your job to figure out who it is. All members aboard need to be questioned on there past where-abouts, as well as who they last interacted with, and what they are doing.  Start in the cafeteria and work your way from there. Do not mess this up.
+
+Dg: …Hey
+Pink: hey?
+Dg: I’m gonna ask you a few questions.
+Pink: I suppose everyone has to start somewhere, but you really gotta work on your social skills, you come off so creepy
+Dg:…
+Pink: go ahead with your interrogation
+Options for the player: 
+•	Do you know what happened to purple?
+•	Where were you before this?
+•	What are you doing right now?
+•	Who did you last speak to?
+Pink:
+ … that’s a sensitive subject...
+I was in the med bay, treating a wound
+On a break right now, I was supposed to meet blue here
+Orange, I needed supplies, ran out of antiseptic.
+
+Dg: very well then, thanks
+Pink: you’re welcome I guess
+
+Storage room unlocks, player then clicks on orange
+
+Dg: whats up buddy!
+
+Orange: bro
+
+Dg: what, I’m working on my social skills.
+
+Orange: tone it down bro, what do you need
+
+Dg: someone woke up on the wrong side of the bed. I need to ask you some questions.
+
+Orange: go on
+
+Options for the player: 
+•	Do you know what happened to purple?
+•	Where were you before this?
+•	What are you doing right now?
+•	Who did you last speak to?
+
+Orange:
+Hell am I supposed to know, nor do I care
+Security, I wanted to check the cams. Someone keeps taking my goldfish
+Grabbing more goldfish.
+Yellow. She’s been pretty stressed about everything (to himself: I also suspect her of taking my goldfish)
+
+Dg: thanks, see you later alligator
+
+Orange: ig bro
+
+Electrical unlocks
+
+Yellow: hey green
+Dg: sup.
+Yellow: do you need something?
+Dg: I have questions
+Yellow: okay? 
+Dg: yea
+Yellow: you’re odd. Ask away
+
+Options for the player: 
+•	Do you know what happened to purple?
+•	Where were you before this?
+•	What are you doing right now?
+•	Who did you last speak to?
+Yellow:
+It was all so sudden… one moment we are playing mario kart and then the next he’s gone. I don’t know what happened to him. The last place I recall him being at was the lower engine
+At the cafeteria, eating
+Red asked me for a favor, can’t tell you, red said it was private.
+Blue
+Dg:thanks.
+Yellow:sure
+Admin room unlocks
