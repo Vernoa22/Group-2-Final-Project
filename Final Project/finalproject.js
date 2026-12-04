@@ -319,4 +319,17 @@ function addClue(newClue) {
 
     clueList.appendChild(listItem);
 }
-}
+accuseButton.addEventListener("click", function() {
+ let accusation = prompt("who do you think the imposter is?);
+   if (accusation === null) {
+  return;
+ }
+ accusation = accusation.toLowerCase();
+
+ if (accusation === imposter) {
+  objective.textContent = "Correct! Red was the imposter! you solved the mystery!";
+ }
+ else {
+  objetive.textContent = "wrong! " + accusation + "was not the imposter. Keep investigating!";
+ }
+});
