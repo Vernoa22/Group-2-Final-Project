@@ -1,29 +1,49 @@
 body{
     background-image: url('https://oyster.ignimgs.com/mediawiki/apis.ign.com/among-us/9/95/Screenshot_%28496%29.png?width=640&dpr=2&format=jpg&auto=webp&quality=80');
-    background-size: cover;
+    background-size: contain;
+    max-width: 100%;
+    background-position: center;
+    
 }
 
 
 /**/
 .red{
+    background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/red.png?raw=true");
+    background-size: contain;
+    width: 100px;
+    height: 100px;
 
 }
 
 .yellow{
-
+    backgroung-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/yellow.png?raw=true");
+    background-size:contain;
+    width: 100px;
+    height: 100px;
 }
 
 .pink{
+    backgroung-image: url();
+    background-size:contain;
+    width: 100px;
+    height: 100px;
 
 }
 
 .blue{
-
+    backgroung-image: url();
+    background-size:contain;
+    width: 100px;
+    height: 100px;
 }
 
 
 .orange{
-
+    backgroung-image: url();
+    background-size:contain;
+    width: 100px;
+    height: 100px;
 }
 
 p{
