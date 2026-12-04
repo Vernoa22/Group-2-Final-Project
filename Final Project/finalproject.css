@@ -24,7 +24,7 @@ body{
 }
 
 .pink{
-    backgroung-image: url();
+    backgroung-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/pink.png?raw=true");
     background-size:contain;
     width: 100px;
     height: 100px;
