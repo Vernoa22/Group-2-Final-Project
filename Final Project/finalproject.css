@@ -9,7 +9,10 @@ body{
 
 /**/
 .red{
-    background-image: url()
+    background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/red.png?raw=true")
+    background-size: contain:
+    width: 100px;
+    height: 100px;
 
 }
 
