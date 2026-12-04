@@ -319,4 +319,4 @@ function addClue(newClue) {
 
     clueList.appendChild(listItem);
 }
-}
+

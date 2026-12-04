@@ -39,9 +39,6 @@ p{
 }
 
 
-
-}
-
 /* when dialog is active the background should blur and get darker*/
 dialog{
     position: fixed;
