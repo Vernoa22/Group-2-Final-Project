@@ -1,14 +1,39 @@
 body{
     background-image: url('https://oyster.ignimgs.com/mediawiki/apis.ign.com/among-us/9/95/Screenshot_%28496%29.png?width=640&dpr=2&format=jpg&auto=webp&quality=80');
-    background-size: contain;
-    max-width: 100%;
-    background-position: center;
-    
+    background-size: cover;
+    max-width: 100vw;   background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+
 }
 
+#map{
+    position: relative;
+    aspect-ratio: 2475/1356;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
 
+#objective{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(239, 189, 158, 0.8);
+    border-radius: 5px;
+    border: 1px solid #000;
+}
+
+#actionlabel{
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: rgba(239, 189, 158, 0.8);
+    border-radius: 5px;
+    border: 1px solid #000;
+}
 /**/
-.red{
+#red{
     background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/red.png?raw=true");
     background-size: contain;
     width: 100px;
@@ -16,51 +41,98 @@ body{
 
 }
 
-.yellow{
-    backgroung-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/yellow.png?raw=true");
+#yellow{
+    background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/yellow.png?raw=true");
     background-size:contain;
     width: 100px;
     height: 100px;
 }
 
-.pink{
-    backgroung-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/pink.png?raw=true");
+#pink{
+    background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/pink.png?raw=true");
     background-size:contain;
     width: 100px;
     height: 100px;
 
 }
 
-.blue{
-    backgroung-image: url();
+#cyan{
+    background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/cyan.png?raw=true");
     background-size:contain;
     width: 100px;
     height: 100px;
 }
 
+#titleScreen{
+position: absolute;
+width: 100%;
+height: 150vh;
+background-color: rgba(84, 215, 180, 0.8);
+justify-content: center;
+align-items: center;
+z-index: 1000;
+}
 
-.orange{
-    backgroung-image: url();
+#context{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background-color: rgba(239, 189, 158, 0.8);
+    border-radius: 5px;
+}
+
+#startButton{
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 20px;
+    background-color: rgba(238, 215, 202, 0.941);
+    border-radius: 5px;
+    border: 1px solid #000;
+}
+
+#orange{
+    background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/orange.png?raw=true");
     background-size:contain;
     width: 100px;
     height: 100px;
 }
 
-p{
-    text-align: left;
-    color: black;
-}
 
 /* this will serve as a guide for the player */
-.clue{
+#clue{
     position: absolute;
     top: 10px;
     right: 10px;
+    padding: 10px;
+    background-color: rgba(239, 189, 158, 0.8);
+    border-radius: 5px;
+    border: 1px solid #000;
 }
 
+#clueList{
+    background-color: rgba(226, 126, 63, 0.8);
+    border-radius: 5px;
+    border: 1px solid #000;
+    margin: 10px;
+    padding: 10px;
+}
+
+#acuseButton{
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    padding: 10px 20px;
+    background-color: rgba(239, 189, 158, 0.8);
+    border-radius: 5px;
+    border: 1px solid #000;
+}
 
 /* when dialog is active the background should blur and get darker*/
-dialog{
+#dialogBox{
     position: fixed;
     top: 50%;
     left: 50%;
@@ -70,9 +142,64 @@ dialog{
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
-dialog::backdrop{
+#dialogBox::backdrop{
     background-color: rgba(0, 0, 0, 0.5);
     backdrop-filter: blur(5px);
+}
+
+#dialogText{
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#questionButtons{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+#closeDialog{
+    padding: 10px 20px;
+    background-color: rgba(239, 189, 158, 0.8);
+    border-radius: 5px;
+    border: 1px solid #000;
+    cursor: pointer;
+}
+
+#characterName{
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(239, 189, 158, 0.8);
+    border-radius: 5px;
+    border: 1px solid #000;
+}
+
+.hidden{
+    display: none;
+}
+
+.npc{
+    position: absolute;
+    width: 4%;
+    height: 100px;
+    background-size: contain;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+}
+
+.npc:hover{
+    transform: translate(-50%, -50%) scale(1.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.room{
+    position: absolute;
+    width: 10%;
 }
