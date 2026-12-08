@@ -320,7 +320,7 @@ function addClue(newClue) {
     clueList.appendChild(listItem);
 }
 accuseButton.addEventListener("click", function() {
-    let accusation = prompt("who do you think the imposter is?);
+    let accusation = prompt("who do you think the imposter is?");
         if (accusation === null) {
     return;
  }
