@@ -3,6 +3,7 @@ body{
     padding: 0;
     overflow: hidden;
     font-family: Arial, sans-serif;
+    background-color: #000000;
 }
 
 h1{
@@ -13,26 +14,22 @@ h1{
 
 #map{
     background-image: url('https://oyster.ignimgs.com/mediawiki/apis.ign.com/among-us/9/95/Screenshot_%28496%29.png?width=640&dpr=2&format=jpg&auto=webp&quality=80');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background-size: 100% 100%;
     position: absolute;
     top: 50%;
     left: 50%;
-    aspect-ratio: 2475/1356;
     transform: translate(-50%, -50%);
-    width: 100%;  
-    min-height: 60vh;
-}
+    width: 100%;
+    max-width: calc(100vh * 2475 / 1356);
+    aspect-ratio: 2475/1356;
+    overflow: hidden;
 
-.map{
     display: grid;
-    grid-template-columns: repeat(6, 1.5fr);
+    grid-template-columns: repeat(6, 1fr);
     grid-template-rows: repeat(4, 1fr);
-    outline: 5px solid black;
     justify-items: center;
     align-items: center;
-    grid-template-areas: 
+    grid-template-areas:
         "room1 room2 room3 room4 room5 room6"
         "room7 room8 room9 room10 room11 room12"
         "room13 room14 room15 room16 room17 room18"
@@ -46,9 +43,8 @@ left: 0;
 display: flex;
 flex-direction: column;
 align-items: center;
-gap: 20px;
 width: 100%;
-height: 160vh;
+height: 100%;
 background-color: rgba(0, 0, 0, 0.5);
 align-items: center;
 z-index: 800;
@@ -56,14 +52,15 @@ z-index: 800;
 
 #startButton{
     position: absolute;
-    bottom:50%;
+    bottom:15%;
     left: 50%;
+    transform: translateX(-50%);
     padding: 20px;
     border: 1px solid #000;
     margin: 10px;
     background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
-
+    cursor:pointer;
 
 }
 
@@ -71,68 +68,51 @@ z-index: 800;
     position: absolute;
     top: 10px;
     left: 10px;
+    margin: 0;
+    padding: 6px 10px;
     background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
     border: 1px solid #000;
+    z-index: 5;
 }
 
-#actionlabel{
+#actionLabel{
     position: absolute;
     bottom: 10px;
     left: 10px;
+    margin: 0;
+    padding: 6px 10px;
     background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
     border: 1px solid #000;
+    z-index: 5;
 }
 /**/
-#red{
-    background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/red.png?raw=true");
-    background-size: contain;
-    width: 100px;
-    height: 100px;
- grid-area: room14;
+#green{ grid-area: room4; cursor: default; }
+
+#pink{ grid-area: room10; }
+
+#orange{ grid-area: room22; }
+
+#yellow{ grid-area: room15; }
+
+#cyan{ grid-area: room17; }
+
+#red{ grid-area: room14; }
+
+#green:hover{
+    transform: none;
 }
 
-#yellow{
-    background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/yellow.png?raw=true");
-    background-size:contain;
-    width: 100px;
-    height: 100px;
- grid-area: room15;
-}
-
-#pink{
-    background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/pink.png?raw=true");
-    background-size:contain;
-    width: 100px;
-    height: 100px;
-grid-area: room10;
-}
-
-#cyan{
-    background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/cyan.png?raw=true");
-    background-size:contain;
-    width: 100px;
-    height: 100px;
-grid-area: room17;
-}
-    
-#orange{
-    background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/orange.png?raw=true");
-    background-size:contain;
-    width: 100px;
-    height: 100px;
-    grid-area: room22;
-}
 
 #context{
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+    max-width: 60%;
     padding: 20px;
     border: 1px solid #000;
-    margin: 10px;
     text-align: center;
     background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
@@ -143,67 +123,26 @@ grid-area: room17;
     position: absolute;
     top: 10px;
     right: 10px;
+    max-width: 25%;
+    max-height: 60%;
+    overflow-y: auto;
     padding: 10px;
+    font-size: 14px;
     background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
     border: 1px solid #000;
+    z-index: 5;
 }
 
 #clueList{
     background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
     border: 1px solid #000;
-    margin: 10px;
-    padding: 10px;
+    margin: 10px 0;
+    padding: 10px 10px 10px 28px;
 }
 
 #accuseButton{
-    position: absolute;
-    bottom: 10px;
-    right: 10px;
-    padding: 10px 20px;
-    background-color: rgba(166, 164, 162, 0.904);
-    border-radius: 5px;
-    border: 1px solid #000;
-}
-
-
-/* when dialog is active the background should blur and get darker*/
-#dialogBox{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    height: 300px;
-    transform: translate(-50%, -50%);
-    margin-top: 20px;
-    background-color:rgba(166, 164, 162, 0.904);
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    z-index: 1000;
-}
-
-#dialogBox::backdrop{
-    background-color: rgba(0, 0, 0, 0.5);
-    backdrop-filter: blur(20px);
-}
-
-#dialogText{
-    font-size: 16px;
-    line-height: 1.5;
-}
-
-#questionButtons{
-    display: flex;
-    justify-content: space-between;
-    margin-top: 20px;
-}
-
-#closeDialog{
     padding: 10px 20px;
     background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
@@ -211,16 +150,56 @@ grid-area: room17;
     cursor: pointer;
 }
 
-#characterName{
-    position: absolute;
-    top: 10px;
+
+/* when dialog is active the background should blur and get darker*/
+#dialogueBox{
+    position: fixed;
+    top: 50%;
     left: 50%;
-    padding: 10px;
-    margin: 10px;
-    transform: translateX(-50%);
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 500px;
+    box-sizing: border-box;
+    background-color: rgba(166, 164, 162, 0.904);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+#dialogueBox[open]{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#dialogueBox::backdrop{
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(20px);
+}
+
+#dialogueText{
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#questionButtons{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+#questionButtons button, 
+#closeDialogue{
+    padding: 10px 20px;
     background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
     border: 1px solid #000;
+    cursor: pointer;
 }
 
 .hidden{
@@ -228,72 +207,12 @@ grid-area: room17;
 }
 
 .npc{
-    position: absolute;
-    width: 4%;
-    height: 100px;
-    background-size: contain;
-    transform: translate(-50%, -50%);
+    width: 24%;
+    height: auto;
     cursor: pointer;
 }
 
 .npc:hover{
-    transform: translate(-50%, -50%) scale(1.1);
+    transform: scale(1.1);
     transition: transform 0.2s ease-in-out;
-}
-
-.room{
-position: absolute;
-top: 50%;
-left: 50%;
-width: 100%;
-height: 100%;
-
-}
-
-#cafeteria{
-position: absolute;
-top: 50%;
-left: 50%;
-width: 100%;
-height: 100%;
-}
-
-#medbay{
-position: absolute;
-top: 50%;
-left: 50%;
-width: 100%;
-height: 100%;
-}
-
-#security{
-position: absolute;
-top: 50%;
-left: 50%;
-width: 100%;
-height: 100%;
-}
-
-#electrical{
-position: absolute;
-top: 50%;
-left: 50%;
-width: 100%;
-height: 100%;
-}
-
-#admin{
-position: absolute;
-top: 50%;
-left: 50%;
-width: 100%;
-height: 100%;
-}
-
-#storage{
-position: absolute;
-top: 50%;
-left: 50%;
-width: 100%;
-height: 100%;
 }
