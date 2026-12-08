@@ -319,13 +319,10 @@ function addClue(newClue) {
 
     clueList.appendChild(listItem);
 }
-<<<<<<< HEAD
-
-=======
 accuseButton.addEventListener("click", function() {
- let accusation = prompt("who do you think the imposter is?);
-   if (accusation === null) {
-  return;
+    let accusation = prompt("who do you think the imposter is?);
+        if (accusation === null) {
+    return;
  }
  accusation = accusation.toLowerCase();
 
@@ -336,4 +333,3 @@ accuseButton.addEventListener("click", function() {
   objetive.textContent = "wrong! " + accusation + "was not the imposter. Keep investigating!";
  }
 });
->>>>>>> 56ce32c82ac4c856ccdf8aa2bd38163b4051c601
