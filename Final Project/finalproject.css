@@ -1,25 +1,77 @@
 body{
-    background-image: url('https://oyster.ignimgs.com/mediawiki/apis.ign.com/among-us/9/95/Screenshot_%28496%29.png?width=640&dpr=2&format=jpg&auto=webp&quality=80');
-    background-size: cover;
-    max-width: 100vw;   background-position: center;
-    background-repeat: no-repeat;
-    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
 
+h1{
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 #map{
-    position: relative;
-    aspect-ratio: 2475/1356;
+    background-image: url('https://oyster.ignimgs.com/mediawiki/apis.ign.com/among-us/9/95/Screenshot_%28496%29.png?width=640&dpr=2&format=jpg&auto=webp&quality=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
     top: 50%;
     left: 50%;
+    aspect-ratio: 2475/1356;
     transform: translate(-50%, -50%);
+    width: 100%;  
+    min-height: 60vh;
+}
+
+.map{
+    display: grid;
+    grid-template-columns: repeat(6, 1.5fr);
+    grid-template-rows: repeat(4, 1fr);
+    outline: 5px solid black;
+    justify-items: center;
+    align-items: center;
+    grid-template-areas: 
+        "room1 room2 room3 room4 room5 room6"
+        "room7 room8 room9 room10 room11 room12"
+        "room13 room14 room15 room16 room17 room18"
+        "room19 room20 room21 room22 room23 room24";
+}
+
+#titleScreen{
+position: absolute;
+top: 0;
+left: 0;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 20px;
+width: 100%;
+height: 160vh;
+background-color: rgba(0, 0, 0, 0.5);
+align-items: center;
+z-index: 800;
+}
+
+#startButton{
+    position: absolute;
+    bottom:50%;
+    left: 50%;
+    padding: 20px;
+    border: 1px solid #000;
+    margin: 10px;
+    background-color: rgba(166, 164, 162, 0.904);
+    border-radius: 5px;
+
+
 }
 
 #objective{
     position: absolute;
     top: 10px;
     left: 10px;
-    background-color: rgba(239, 189, 158, 0.8);
+    background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
     border: 1px solid #000;
 }
@@ -28,7 +80,7 @@ body{
     position: absolute;
     bottom: 10px;
     left: 10px;
-    background-color: rgba(239, 189, 158, 0.8);
+    background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
     border: 1px solid #000;
 }
@@ -38,7 +90,7 @@ body{
     background-size: contain;
     width: 100px;
     height: 100px;
-
+ grid-area: room14;
 }
 
 #yellow{
@@ -46,6 +98,7 @@ body{
     background-size:contain;
     width: 100px;
     height: 100px;
+ grid-area: room15;
 }
 
 #pink{
@@ -53,7 +106,7 @@ body{
     background-size:contain;
     width: 100px;
     height: 100px;
-
+grid-area: room10;
 }
 
 #cyan{
@@ -61,16 +114,15 @@ body{
     background-size:contain;
     width: 100px;
     height: 100px;
+grid-area: room17;
 }
-
-#titleScreen{
-position: absolute;
-width: 100%;
-height: 150vh;
-background-color: rgba(84, 215, 180, 0.8);
-justify-content: center;
-align-items: center;
-z-index: 1000;
+    
+#orange{
+    background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/orange.png?raw=true");
+    background-size:contain;
+    width: 100px;
+    height: 100px;
+    grid-area: room22;
 }
 
 #context{
@@ -78,29 +130,13 @@ z-index: 1000;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    text-align: center;
-    background-color: rgba(239, 189, 158, 0.8);
-    border-radius: 5px;
-}
-
-#startButton{
-    position: absolute;
-    bottom: 10px;
-    left: 50%;
-    transform: translateX(-50%);
-    padding: 10px 20px;
-    background-color: rgba(238, 215, 202, 0.941);
-    border-radius: 5px;
+    padding: 20px;
     border: 1px solid #000;
+    margin: 10px;
+    text-align: center;
+    background-color: rgba(166, 164, 162, 0.904);
+    border-radius: 5px;
 }
-
-#orange{
-    background-image: url("https://github.com/Vernoa22/Group-2-Final-Project/blob/main/images/orange.png?raw=true");
-    background-size:contain;
-    width: 100px;
-    height: 100px;
-}
-
 
 /* this will serve as a guide for the player */
 #clue{
@@ -108,13 +144,13 @@ z-index: 1000;
     top: 10px;
     right: 10px;
     padding: 10px;
-    background-color: rgba(239, 189, 158, 0.8);
+    background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
     border: 1px solid #000;
 }
 
 #clueList{
-    background-color: rgba(226, 126, 63, 0.8);
+    background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
     border: 1px solid #000;
     margin: 10px;
@@ -126,30 +162,34 @@ z-index: 1000;
     bottom: 10px;
     right: 10px;
     padding: 10px 20px;
-    background-color: rgba(239, 189, 158, 0.8);
+    background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
     border: 1px solid #000;
 }
 
+
 /* when dialog is active the background should blur and get darker*/
 #dialogBox{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
     position: fixed;
     top: 50%;
     left: 50%;
+    height: 300px;
     transform: translate(-50%, -50%);
-    background-color: rgb(224, 202, 151);
+    margin-top: 20px;
+    background-color:rgba(166, 164, 162, 0.904);
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     z-index: 1000;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
 }
 
 #dialogBox::backdrop{
     background-color: rgba(0, 0, 0, 0.5);
-    backdrop-filter: blur(5px);
+    backdrop-filter: blur(20px);
 }
 
 #dialogText{
@@ -165,7 +205,7 @@ z-index: 1000;
 
 #closeDialog{
     padding: 10px 20px;
-    background-color: rgba(239, 189, 158, 0.8);
+    background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
     border: 1px solid #000;
     cursor: pointer;
@@ -175,8 +215,10 @@ z-index: 1000;
     position: absolute;
     top: 10px;
     left: 50%;
+    padding: 10px;
+    margin: 10px;
     transform: translateX(-50%);
-    background-color: rgba(239, 189, 158, 0.8);
+    background-color: rgba(166, 164, 162, 0.904);
     border-radius: 5px;
     border: 1px solid #000;
 }
@@ -200,6 +242,59 @@ z-index: 1000;
 }
 
 .room{
-    position: absolute;
-    width: 10%;
+position: absolute;
+top: 50%;
+left: 50%;
+width: 100%;
+height: 100%;
+
 }
+
+#cafeteria{
+position: absolute;
+top: 50%;
+left: 50%;
+width: 100%;
+height: 100%;
+}
+
+#medbay{
+position: absolute;
+top: 50%;
+left: 50%;
+width: 100%;
+height: 100%;
+}
+
+#security{
+position: absolute;
+top: 50%;
+left: 50%;
+width: 100%;
+height: 100%;
+}
+
+#electrical{
+position: absolute;
+top: 50%;
+left: 50%;
+width: 100%;
+height: 100%;
+}
+
+#admin{
+position: absolute;
+top: 50%;
+left: 50%;
+width: 100%;
+height: 100%;
+}
+
+#storage{
+position: absolute;
+top: 50%;
+left: 50%;
+width: 100%;
+height: 100%;
+}
+
