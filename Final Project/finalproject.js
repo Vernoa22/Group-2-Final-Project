@@ -326,10 +326,10 @@ accuseButton.addEventListener("click", function() {
  }
  accusation = accusation.toLowerCase();
 
- if (accusation === imposter) {
-  objective.textContent = "Correct! Red was the imposter! you solved the mystery!";
+if (accusation === imposter) {
+    objective.textContent = "Correct! Red was the imposter! you solved the mystery!";
  }
- else {
-  objetive.textContent = "wrong! " + accusation + "was not the imposter. Keep investigating!";
+else {
+    objective.textContent = "Wrong! " + accusation + "was not the imposter. Keep investigating!";
  }
 });
