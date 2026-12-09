@@ -1,0 +1,218 @@
+body{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+}
+
+h1{
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+#map{
+    background-image: url('https://oyster.ignimgs.com/mediawiki/apis.ign.com/among-us/9/95/Screenshot_%28496%29.png?width=640&dpr=2&format=jpg&auto=webp&quality=80');
+    background-size: 100% 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    max-width: calc(100vh * 2475 / 1356);
+    aspect-ratio: 2475/1356;
+    overflow: hidden;
+
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    grid-template-areas:
+        "room1 room2 room3 room4 room5 room6"
+        "room7 room8 room9 room10 room11 room12"
+        "room13 room14 room15 room16 room17 room18"
+        "room19 room20 room21 room22 room23 room24";
+}
+
+#titleScreen{
+position: absolute;
+top: 0;
+left: 0;
+display: flex;
+flex-direction: column;
+align-items: center;
+width: 100%;
+height: 100%;
+background-color: rgba(0, 0, 0, 0.5);
+align-items: center;
+z-index: 800;
+}
+
+#startButton{
+    position: absolute;
+    bottom:15%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 20px;
+    border: 1px solid #000;
+    margin: 10px;
+    background-color: rgba(166, 164, 162, 0.904);
+    border-radius: 5px;
+    cursor:pointer;
+
+}
+
+#objective{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    margin: 0;
+    padding: 6px 10px;
+    background-color: rgba(166, 164, 162, 0.904);
+    border-radius: 5px;
+    border: 1px solid #000;
+    z-index: 5;
+}
+
+#actionLabel{
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    margin: 0;
+    padding: 6px 10px;
+    background-color: rgba(166, 164, 162, 0.904);
+    border-radius: 5px;
+    border: 1px solid #000;
+    z-index: 5;
+}
+/**/
+#green{ grid-area: room4; cursor: default; }
+
+#pink{ grid-area: room10; }
+
+#orange{ grid-area: room22; }
+
+#yellow{ grid-area: room15; }
+
+#cyan{ grid-area: room17; }
+
+#red{ grid-area: room14; }
+
+#green:hover{
+    transform: none;
+}
+
+
+#context{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 60%;
+    padding: 20px;
+    border: 1px solid #000;
+    text-align: center;
+    background-color: rgba(166, 164, 162, 0.904);
+    border-radius: 5px;
+}
+
+/* this will serve as a guide for the player */
+#clue{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    max-width: 25%;
+    max-height: 60%;
+    overflow-y: auto;
+    padding: 10px;
+    font-size: 14px;
+    background-color: rgba(166, 164, 162, 0.904);
+    border-radius: 5px;
+    border: 1px solid #000;
+    z-index: 5;
+}
+
+#clueList{
+    background-color: rgba(166, 164, 162, 0.904);
+    border-radius: 5px;
+    border: 1px solid #000;
+    margin: 10px 0;
+    padding: 10px 10px 10px 28px;
+}
+
+#accuseButton{
+    padding: 10px 20px;
+    background-color: rgba(166, 164, 162, 0.904);
+    border-radius: 5px;
+    border: 1px solid #000;
+    cursor: pointer;
+}
+
+
+/* when dialog is active the background should blur and get darker*/
+#dialogueBox{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 500px;
+    box-sizing: border-box;
+    background-color: rgba(166, 164, 162, 0.904);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+#dialogueBox[open]{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#dialogueBox::backdrop{
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(20px);
+}
+
+#dialogueText{
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#questionButtons{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+#questionButtons button, 
+#closeDialogue{
+    padding: 10px 20px;
+    background-color: rgba(166, 164, 162, 0.904);
+    border-radius: 5px;
+    border: 1px solid #000;
+    cursor: pointer;
+}
+
+.hidden{
+    display: none;
+}
+
+.npc{
+    width: 24%;
+    height: auto;
+    cursor: pointer;
+}
+
+.npc:hover{
+    transform: scale(1.1);
+    transition: transform 0.2s ease-in-out;
+}
